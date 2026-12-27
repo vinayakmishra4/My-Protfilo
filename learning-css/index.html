@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My CSS notes, code, and first project, in 8 parts.">
+  <title>Learning CSS: one style at a time</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top">Learning CSS</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#parts">Parts</a>
+    <a href="#project">Project</a>
+    <a href="#links">Links</a>
+    <button id="themeBtn" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <h1>Learning CSS</h1>
+    <p class="tag">One style at a time</p>
+    <p class="lede">My notes, code, and a first project, in 8 parts.</p>
+    <ol class="strip" aria-label="Jump to a part">
+      <li><a class="s1" href="#p1" aria-label="Part 1">1</a></li>
+      <li><a class="s2" href="#p2" aria-label="Part 2">2</a></li>
+      <li><a class="s3" href="#p3" aria-label="Part 3">3</a></li>
+      <li><a class="s4" href="#p4" aria-label="Part 4">4</a></li>
+      <li><a class="s5" href="#p5" aria-label="Part 5">5</a></li>
+      <li><a class="s6" href="#p6" aria-label="Part 6">6</a></li>
+      <li><a class="s7" href="#p7" aria-label="Part 7">7</a></li>
+      <li><a class="s8" href="#p8" aria-label="Part 8">8</a></li>
+      <li><a class="sx" href="#project" aria-label="Project">P</a></li>
+    </ol>
+    <p class="status">8 parts covered and 1 project built</p>
+  </section>
+
+  <section id="parts">
+    <div class="bar">
+      <h2>The 8 parts</h2>
+      <input id="search" type="search" placeholder="Search topics, like grid or margin" aria-label="Search the parts">
+      <button id="toggleAll" type="button">Expand all</button>
+    </div>
+
+    <div class="grid">
+
+      <article class="part p1" id="p1" data-keywords="selectors id class inline internal external dom link style">
+        <div class="spec sp1" aria-hidden="true"><i>h2</i><i>#first</i><i>.red</i></div>
+        <h3><span class="num">1</span>Creating your first CSS website</h3>
+        <p>How HTML and CSS fit together, and how to select elements.</p>
+        <ul>
+          <li>Three ways to add CSS: style tag, inline, and external</li>
+          <li>Selectors for elements, ids, classes, groups, and everything</li>
+          <li>An id is unique; a class can be shared</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>selector { property: value; }</code>
+          <code>#id-name { property: value; }</code>
+          <code>.class-name { property: value; }</code>
+          <code>&lt;link rel="stylesheet" href="file-name.css"&gt;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Intro-to-css">Intro-to-css</a> <a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Ways-to-CSS">Ways-to-CSS</a></p>
+      </article>
+
+      <article class="part p2" id="p2" data-keywords="color colors background rgb hex hsl image repeat size position attachment shorthand">
+        <div class="spec sp2" aria-hidden="true"><i>rgb</i><i>hex</i><i>hsl</i></div>
+        <h3><span class="num">2</span>Colors and backgrounds</h3>
+        <p>Coloring text and containers, and controlling background images.</p>
+        <ul>
+          <li>RGB, HEX, and HSL color values</li>
+          <li>Background image, repeat, size, position, and attachment</li>
+          <li>The background shorthand sets them all at once</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>color: value;</code>
+          <code>rgb(red, green, blue)</code>
+          <code>hsl(hue, saturation, lightness)</code>
+          <code>background: color image repeat attachment position;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Coluring-Background">Coluring-Background</a></p>
+      </article>
+
+      <article class="part p3" id="p3" data-keywords="box model margin padding border radius collapse box-sizing width height">
+        <div class="spec" aria-hidden="true"><div class="bm"><span><b></b></span></div></div>
+        <h3><span class="num">3</span>The CSS box model</h3>
+        <p>Every element is a box with content, padding, border, and margin.</p>
+        <ul>
+          <li>Margin and padding take one, two, or four values</li>
+          <li>Margin collapse: the larger margin wins</li>
+          <li>box-sizing is content-box or border-box</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>property: top right bottom left;</code>
+          <code>border: width style color;</code>
+          <code>box-sizing: value;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/BOX-Model">BOX-Model</a></p>
+      </article>
+
+      <article class="part p4" id="p4" data-keywords="fonts font display block inline inline-block none visibility text align family google line-height">
+        <div class="spec sp4" aria-hidden="true"><i>Aa</i><i>Aa</i><i>Aa</i></div>
+        <h3><span class="num">4</span>Fonts and display</h3>
+        <p>How elements flow, and how to style text and fonts.</p>
+        <ul>
+          <li>block, inline, and inline-block</li>
+          <li>display: none removes an element; visibility: hidden keeps its space</li>
+          <li>font-family takes a fallback list, and Google Fonts can be added</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>display: value;</code>
+          <code>text-align: value;</code>
+          <code>font-family: "font-name", generic-family;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Font-Display">Font-Display</a></p>
+      </article>
+
+      <article class="part p5" id="p5" data-keywords="size units em rem vw vh percent position static relative absolute fixed sticky z-index list-style lists">
+        <div class="spec" aria-hidden="true"><div class="pos"><i></i></div></div>
+        <h3><span class="num">5</span>Size, position and lists</h3>
+        <p>Flexible units, positioning, stacking order, and list styling.</p>
+        <ul>
+          <li>Relative units: em, rem, vw, vh, and %</li>
+          <li>Position: static, relative, absolute, fixed, and sticky</li>
+          <li>z-index sets the stacking order; list-style styles lists</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>position: value;</code>
+          <code>z-index: number;</code>
+          <code>list-style: type position image;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Size-Postions-Lists">Size-Postions-Lists</a></p>
+      </article>
+
+      <article class="part p6" id="p6" data-keywords="flexbox flex float clear axis justify-content align-items wrap order grow shrink">
+        <div class="spec sp6" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3><span class="num">6</span>Flexbox</h3>
+        <p>Float and clear first, then Flexbox for laying out items in a container.</p>
+        <ul>
+          <li>float and clear</li>
+          <li>The main axis and the cross axis</li>
+          <li>justify-content, align-items, and flex-wrap</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>display: flex;</code>
+          <code>flex-direction: value;</code>
+          <code>justify-content: value;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Flexbox">Flexbox</a></p>
+      </article>
+
+      <article class="part p7" id="p7" data-keywords="grid media queries responsive columns rows gap span template">
+        <div class="spec sp7" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i></div></div>
+        <h3><span class="num">7</span>CSS grid and media queries</h3>
+        <p>Two-dimensional layouts, and styles that respond to screen size.</p>
+        <ul>
+          <li>grid-template-columns and grid-template-rows</li>
+          <li>grid-gap, and grid-column to span columns</li>
+          <li>@media applies CSS only when a condition is true</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>display: grid;</code>
+          <code>grid-template-columns: size size size;</code>
+          <code>@media only screen and (max-width: width) { selector { property: value; } }</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/Gridbox">Gridbox</a></p>
+      </article>
+
+      <article class="part p8" id="p8" data-keywords="transform transition animation keyframes translate rotate scale skew delay duration">
+        <div class="spec sp8" aria-hidden="true"><i></i></div>
+        <h3><span class="num">8</span>Transforms, transitions and animations</h3>
+        <p>Moving, resizing, and animating elements.</p>
+        <ul>
+          <li>translate, rotate, scale, and skew</li>
+          <li>Transitions change a property smoothly</li>
+          <li>@keyframes plus the animation properties</li>
+        </ul>
+        <details>
+          <summary>Syntax to remember</summary>
+          <code>transform: method(value);</code>
+          <code>transition: property duration timing-function delay;</code>
+          <code>animation: name duration timing-function delay iteration-count direction;</code>
+        </details>
+        <p class="code"><a href="https://github.com/vinayakmishra4/Learning-CSS/tree/main/2D-Transfromartion-css">2D-Transfromartion-css</a></p>
+      </article>
+
+    </div>
+    <p id="noResults" class="empty" hidden>No part matches that search. Try a word like color, flex, or position.</p>
+  </section>
+
+  <section id="project">
+    <h2>Project 1: AmzFlipla</h2>
+    <div class="project">
+      <h3>A responsive e-commerce homepage</h3>
+      <p>Built with HTML, CSS, and JavaScript as the project from the end of my notes. It has search, a cart counter, shopping categories, and a mobile menu.</p>
+      <ul>
+        <li>CSS Grid lays out the categories and product cards, and Flexbox arranges the navbar.</li>
+        <li>Three media queries (900px, 650px, and 380px) adapt the page for tablets and phones.</li>
+        <li>JavaScript powers the search, the cart counter, and the mobile menu.</li>
+      </ul>
+      <a class="btn" href="https://github.com/vinayakmishra4/AmzFlipla-E-Commerce-Website">View the code</a>
+    </div>
+  </section>
+
+  <section id="links">
+    <h2>Links</h2>
+    <ul class="links">
+      <li><a href="https://github.com/vinayakmishra4/Learning-CSS">Learning-CSS on GitHub</a>: notes and code for every part</li>
+      <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN Web Docs: CSS</a>: the reference to check for every property</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>Made with ❤️ while learning CSS.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
